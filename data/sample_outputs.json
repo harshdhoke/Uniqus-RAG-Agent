@@ -1,0 +1,299 @@
+[
+  {
+    "query": "What was NVIDIA's total revenue in fiscal year 2024?",
+    "answer": "310",
+    "reasoning": "Retrieved metric from top relevant chunk.",
+    "sub_queries": [
+      "NVDA total revenue 2024"
+    ],
+    "sources": [
+      {
+        "company": "NVDA",
+        "year": 2022,
+        "excerpt": "EX-3.1 2 nvidia-restatedcertificate.htm EX-3.1 Document RESTATED CERTIFICATE OF INCORPORATION NVIDIA Corporation , a corporation organized and existing under and by virtue of the General Corporation Law of the State of Delaware, hereby certifies as follows: 1. The name of the corporation is NVIDIA Corporation . 2. The corporation\u2019s original Certificate of Incorporation was filed with the Secretary of State on February 24, 1998 under the name of N...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2022.htm"
+      },
+      {
+        "company": "NVDA",
+        "year": 2023,
+        "excerpt": "EX-4.6 2 nvidia-202310xkdescription.htm EX-4.6 Document Exhibit 4.6 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 NVIDIA Corporation (\u201c we ,\u201d \u201c our ,\u201d \u201c us ,\u201d or the \u201c Company \u201d) has one class of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended: our common stock. DESCRIPTION OF COMMON STOCK General The following summary of the terms of o...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2023.htm"
+      }
+    ]
+  },
+  {
+    "query": "What percentage of Google's 2023 revenue came from advertising?",
+    "answer": "476190.5%",
+    "reasoning": "Computed segment / total revenue share from extracted values.",
+    "sub_queries": [
+      "GOOGL advertising revenue 2023",
+      "GOOGL total revenue 2023"
+    ],
+    "sources": [
+      {
+        "company": "GOOGL",
+        "year": 2024,
+        "excerpt": "EX-10.02 2 googexhibit1002q42023.htm EX-10.02 Document Exhibit 10.02 SUBJECT TO BOARD APPROVAL [DATE] Dear [NAME], On behalf of Alphabet Inc. (Alphabet), I am pleased to offer you a position as a member of Alphabet\u2019s Board of Directors (the \u201cBoard\u201d), subject to and commencing upon the approval of your appointment by the Board. As compensation for your services to Alphabet, you will be granted an initial equity award of $1,000,000 in the form of A...",
+        "section": "GENERAL",
+        "path": "data/raw\\1652044_2024.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2023,
+        "excerpt": "EX-21 2 msft-ex21.htm EX-21 EX-21 Exhibit 21 SUBSIDIARIES OF REGISTRANT The following is a list of subsidiaries of Microsoft Corporation as of June 30, 2023, omitting subsidiaries which, considered in the aggregate, would not constitute a significant subsidiary. Name Where Incorporated Microsoft Ireland Research Ireland Microsoft Global Finance Ireland Microsoft Ireland Operations Limited Ireland Microsoft Online, Inc. United States LinkedIn Corp...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2023.htm"
+      },
+      {
+        "company": "NVDA",
+        "year": 2023,
+        "excerpt": "EX-4.6 2 nvidia-202310xkdescription.htm EX-4.6 Document Exhibit 4.6 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 NVIDIA Corporation (\u201c we ,\u201d \u201c our ,\u201d \u201c us ,\u201d or the \u201c Company \u201d) has one class of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended: our common stock. DESCRIPTION OF COMMON STOCK General The following summary of the terms of o...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2023.htm"
+      },
+      {
+        "company": "GOOGL",
+        "year": 2023,
+        "excerpt": "EX-4.20 2 googexhibit420q42022.htm EX-4.20 Document Exhibit 4.20 DESCRIPTION OF SECURITIES The following summary of the rights of our Class A Common Stock, Class B Common Stock, Class C Capital Stock, and preferred stock (collectively, the \u201cAlphabet securities\u201d) does not purport to be complete. This summary is subject to and qualified by the provisions of our Amended and Restated Certificate of Incorporation (\u201c Certificate of Incorporation \u201d), Am...",
+        "section": "GENERAL",
+        "path": "data/raw\\1652044_2023.htm"
+      }
+    ]
+  },
+  {
+    "query": "How much did Microsoft's cloud revenue grow from 2022 to 2023?",
+    "answer": "Change: 0 (0.0%)",
+    "reasoning": "Computed growth between figures extracted for the two years.",
+    "sub_queries": [
+      "MSFT cloud revenue 2022",
+      "MSFT cloud revenue 2023"
+    ],
+    "sources": [
+      {
+        "company": "MSFT",
+        "year": 2023,
+        "excerpt": "EX-21 2 msft-ex21.htm EX-21 EX-21 Exhibit 21 SUBSIDIARIES OF REGISTRANT The following is a list of subsidiaries of Microsoft Corporation as of June 30, 2023, omitting subsidiaries which, considered in the aggregate, would not constitute a significant subsidiary. Name Where Incorporated Microsoft Ireland Research Ireland Microsoft Global Finance Ireland Microsoft Ireland Operations Limited Ireland Microsoft Online, Inc. United States LinkedIn Corp...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2023.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2022,
+        "excerpt": "EX-21 2 msft-ex21_8.htm EX-21 msft-ex21_8.htm Exhibit 21 SUBSIDIARIES OF REGISTRANT The following is a list of subsidiaries of Microsoft Corporation as of June 30, 2022, omitting subsidiaries which, considered in the aggregate, would not constitute a significant subsidiary. Name Where Incorporated Microsoft Ireland Research Ireland Microsoft Global Finance Ireland Microsoft Ireland Operations Limited Ireland Microsoft Online, Inc. United States L...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2022.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2023,
+        "excerpt": "EX-21 2 msft-ex21.htm EX-21 EX-21 Exhibit 21 SUBSIDIARIES OF REGISTRANT The following is a list of subsidiaries of Microsoft Corporation as of June 30, 2023, omitting subsidiaries which, considered in the aggregate, would not constitute a significant subsidiary. Name Where Incorporated Microsoft Ireland Research Ireland Microsoft Global Finance Ireland Microsoft Ireland Operations Limited Ireland Microsoft Online, Inc. United States LinkedIn Corp...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2023.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2022,
+        "excerpt": "EX-21 2 msft-ex21_8.htm EX-21 msft-ex21_8.htm Exhibit 21 SUBSIDIARIES OF REGISTRANT The following is a list of subsidiaries of Microsoft Corporation as of June 30, 2022, omitting subsidiaries which, considered in the aggregate, would not constitute a significant subsidiary. Name Where Incorporated Microsoft Ireland Research Ireland Microsoft Global Finance Ireland Microsoft Ireland Operations Limited Ireland Microsoft Online, Inc. United States L...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2022.htm"
+      }
+    ]
+  },
+  {
+    "query": "Which of the three companies had the highest gross margin in 2023?",
+    "answer": "See sources",
+    "reasoning": "Returned most relevant excerpts to help answer the question.",
+    "sub_queries": [
+      "Which of the three companies had the highest gross margin in 2023?"
+    ],
+    "sources": [
+      {
+        "company": "MSFT",
+        "year": 2024,
+        "excerpt": "EX-4.26 2 msft-ex4_26.htm EX-4.26 EX-4.26 Exhibit 4.26 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of July 30, 2024, Microsoft Corporation has three classes of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d): (1) our Common Stock; (2) our 3.125% Notes due 2028; and (3) our 2.625% Notes due 2033. Description of ...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2024.htm"
+      },
+      {
+        "company": "NVDA",
+        "year": 2022,
+        "excerpt": "EX-3.1 2 nvidia-restatedcertificate.htm EX-3.1 Document RESTATED CERTIFICATE OF INCORPORATION NVIDIA Corporation , a corporation organized and existing under and by virtue of the General Corporation Law of the State of Delaware, hereby certifies as follows: 1. The name of the corporation is NVIDIA Corporation . 2. The corporation\u2019s original Certificate of Incorporation was filed with the Secretary of State on February 24, 1998 under the name of N...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2022.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2024,
+        "excerpt": "EX-4.26 2 msft-ex4_26.htm EX-4.26 EX-4.26 Exhibit 4.26 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of July 30, 2024, Microsoft Corporation has three classes of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d): (1) our Common Stock; (2) our 3.125% Notes due 2028; and (3) our 2.625% Notes due 2033. Description of ...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2024.htm"
+      },
+      {
+        "company": "NVDA",
+        "year": 2022,
+        "excerpt": "EX-3.1 2 nvidia-restatedcertificate.htm EX-3.1 Document RESTATED CERTIFICATE OF INCORPORATION NVIDIA Corporation , a corporation organized and existing under and by virtue of the General Corporation Law of the State of Delaware, hereby certifies as follows: 1. The name of the corporation is NVIDIA Corporation . 2. The corporation\u2019s original Certificate of Incorporation was filed with the Secretary of State on February 24, 1998 under the name of N...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2022.htm"
+      },
+      {
+        "company": "GOOGL",
+        "year": 2023,
+        "excerpt": "EX-4.20 2 googexhibit420q42022.htm EX-4.20 Document Exhibit 4.20 DESCRIPTION OF SECURITIES The following summary of the rights of our Class A Common Stock, Class B Common Stock, Class C Capital Stock, and preferred stock (collectively, the \u201cAlphabet securities\u201d) does not purport to be complete. This summary is subject to and qualified by the provisions of our Amended and Restated Certificate of Incorporation (\u201c Certificate of Incorporation \u201d), Am...",
+        "section": "GENERAL",
+        "path": "data/raw\\1652044_2023.htm"
+      },
+      {
+        "company": "NVDA",
+        "year": 2023,
+        "excerpt": "EX-4.6 2 nvidia-202310xkdescription.htm EX-4.6 Document Exhibit 4.6 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 NVIDIA Corporation (\u201c we ,\u201d \u201c our ,\u201d \u201c us ,\u201d or the \u201c Company \u201d) has one class of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended: our common stock. DESCRIPTION OF COMMON STOCK General The following summary of the terms of o...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2023.htm"
+      }
+    ]
+  },
+  {
+    "query": "Compare the R&D spending as a percentage of revenue across all three companies in 2023",
+    "answer": "See sources",
+    "reasoning": "Returned most relevant excerpts to help answer the question.",
+    "sub_queries": [
+      "Compare the R&D spending as a percentage of revenue across all three companies in 2023"
+    ],
+    "sources": [
+      {
+        "company": "MSFT",
+        "year": 2024,
+        "excerpt": "EX-4.26 2 msft-ex4_26.htm EX-4.26 EX-4.26 Exhibit 4.26 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of July 30, 2024, Microsoft Corporation has three classes of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d): (1) our Common Stock; (2) our 3.125% Notes due 2028; and (3) our 2.625% Notes due 2033. Description of ...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2024.htm"
+      },
+      {
+        "company": "GOOGL",
+        "year": 2023,
+        "excerpt": "EX-4.20 2 googexhibit420q42022.htm EX-4.20 Document Exhibit 4.20 DESCRIPTION OF SECURITIES The following summary of the rights of our Class A Common Stock, Class B Common Stock, Class C Capital Stock, and preferred stock (collectively, the \u201cAlphabet securities\u201d) does not purport to be complete. This summary is subject to and qualified by the provisions of our Amended and Restated Certificate of Incorporation (\u201c Certificate of Incorporation \u201d), Am...",
+        "section": "GENERAL",
+        "path": "data/raw\\1652044_2023.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2024,
+        "excerpt": "EX-4.26 2 msft-ex4_26.htm EX-4.26 EX-4.26 Exhibit 4.26 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of July 30, 2024, Microsoft Corporation has three classes of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d): (1) our Common Stock; (2) our 3.125% Notes due 2028; and (3) our 2.625% Notes due 2033. Description of ...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2024.htm"
+      },
+      {
+        "company": "GOOGL",
+        "year": 2023,
+        "excerpt": "EX-4.20 2 googexhibit420q42022.htm EX-4.20 Document Exhibit 4.20 DESCRIPTION OF SECURITIES The following summary of the rights of our Class A Common Stock, Class B Common Stock, Class C Capital Stock, and preferred stock (collectively, the \u201cAlphabet securities\u201d) does not purport to be complete. This summary is subject to and qualified by the provisions of our Amended and Restated Certificate of Incorporation (\u201c Certificate of Incorporation \u201d), Am...",
+        "section": "GENERAL",
+        "path": "data/raw\\1652044_2023.htm"
+      },
+      {
+        "company": "NVDA",
+        "year": 2023,
+        "excerpt": "EX-4.6 2 nvidia-202310xkdescription.htm EX-4.6 Document Exhibit 4.6 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 NVIDIA Corporation (\u201c we ,\u201d \u201c our ,\u201d \u201c us ,\u201d or the \u201c Company \u201d) has one class of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended: our common stock. DESCRIPTION OF COMMON STOCK General The following summary of the terms of o...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2023.htm"
+      },
+      {
+        "company": "NVDA",
+        "year": 2022,
+        "excerpt": "EX-3.1 2 nvidia-restatedcertificate.htm EX-3.1 Document RESTATED CERTIFICATE OF INCORPORATION NVIDIA Corporation , a corporation organized and existing under and by virtue of the General Corporation Law of the State of Delaware, hereby certifies as follows: 1. The name of the corporation is NVIDIA Corporation . 2. The corporation\u2019s original Certificate of Incorporation was filed with the Secretary of State on February 24, 1998 under the name of N...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2022.htm"
+      }
+    ]
+  },
+  {
+    "query": "How did each company's operating margin change from 2022 to 2024?",
+    "answer": "Change: -19,000,000 (-90.5%)",
+    "reasoning": "Computed growth between figures extracted for the two years.",
+    "sub_queries": [
+      " revenue 2022",
+      " revenue 2024"
+    ],
+    "sources": [
+      {
+        "company": "MSFT",
+        "year": 2023,
+        "excerpt": "EX-21 2 msft-ex21.htm EX-21 EX-21 Exhibit 21 SUBSIDIARIES OF REGISTRANT The following is a list of subsidiaries of Microsoft Corporation as of June 30, 2023, omitting subsidiaries which, considered in the aggregate, would not constitute a significant subsidiary. Name Where Incorporated Microsoft Ireland Research Ireland Microsoft Global Finance Ireland Microsoft Ireland Operations Limited Ireland Microsoft Online, Inc. United States LinkedIn Corp...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2023.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2022,
+        "excerpt": "EX-21 2 msft-ex21_8.htm EX-21 msft-ex21_8.htm Exhibit 21 SUBSIDIARIES OF REGISTRANT The following is a list of subsidiaries of Microsoft Corporation as of June 30, 2022, omitting subsidiaries which, considered in the aggregate, would not constitute a significant subsidiary. Name Where Incorporated Microsoft Ireland Research Ireland Microsoft Global Finance Ireland Microsoft Ireland Operations Limited Ireland Microsoft Online, Inc. United States L...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2022.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2024,
+        "excerpt": "EX-4.26 2 msft-ex4_26.htm EX-4.26 EX-4.26 Exhibit 4.26 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of July 30, 2024, Microsoft Corporation has three classes of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d): (1) our Common Stock; (2) our 3.125% Notes due 2028; and (3) our 2.625% Notes due 2033. Description of ...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2024.htm"
+      },
+      {
+        "company": "GOOGL",
+        "year": 2024,
+        "excerpt": "EX-10.02 2 googexhibit1002q42023.htm EX-10.02 Document Exhibit 10.02 SUBJECT TO BOARD APPROVAL [DATE] Dear [NAME], On behalf of Alphabet Inc. (Alphabet), I am pleased to offer you a position as a member of Alphabet\u2019s Board of Directors (the \u201cBoard\u201d), subject to and commencing upon the approval of your appointment by the Board. As compensation for your services to Alphabet, you will be granted an initial equity award of $1,000,000 in the form of A...",
+        "section": "GENERAL",
+        "path": "data/raw\\1652044_2024.htm"
+      }
+    ]
+  },
+  {
+    "query": "What are the main AI risks mentioned by each company and how do they differ?",
+    "answer": "See sources",
+    "reasoning": "Returned most relevant excerpts to help answer the question.",
+    "sub_queries": [
+      "What are the main AI risks mentioned by each company and how do they differ?"
+    ],
+    "sources": [
+      {
+        "company": "GOOGL",
+        "year": 2023,
+        "excerpt": "EX-4.20 2 googexhibit420q42022.htm EX-4.20 Document Exhibit 4.20 DESCRIPTION OF SECURITIES The following summary of the rights of our Class A Common Stock, Class B Common Stock, Class C Capital Stock, and preferred stock (collectively, the \u201cAlphabet securities\u201d) does not purport to be complete. This summary is subject to and qualified by the provisions of our Amended and Restated Certificate of Incorporation (\u201c Certificate of Incorporation \u201d), Am...",
+        "section": "GENERAL",
+        "path": "data/raw\\1652044_2023.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2024,
+        "excerpt": "EX-4.26 2 msft-ex4_26.htm EX-4.26 EX-4.26 Exhibit 4.26 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of July 30, 2024, Microsoft Corporation has three classes of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d): (1) our Common Stock; (2) our 3.125% Notes due 2028; and (3) our 2.625% Notes due 2033. Description of ...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2024.htm"
+      },
+      {
+        "company": "GOOGL",
+        "year": 2023,
+        "excerpt": "EX-4.20 2 googexhibit420q42022.htm EX-4.20 Document Exhibit 4.20 DESCRIPTION OF SECURITIES The following summary of the rights of our Class A Common Stock, Class B Common Stock, Class C Capital Stock, and preferred stock (collectively, the \u201cAlphabet securities\u201d) does not purport to be complete. This summary is subject to and qualified by the provisions of our Amended and Restated Certificate of Incorporation (\u201c Certificate of Incorporation \u201d), Am...",
+        "section": "GENERAL",
+        "path": "data/raw\\1652044_2023.htm"
+      },
+      {
+        "company": "MSFT",
+        "year": 2024,
+        "excerpt": "EX-4.26 2 msft-ex4_26.htm EX-4.26 EX-4.26 Exhibit 4.26 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 As of July 30, 2024, Microsoft Corporation has three classes of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d): (1) our Common Stock; (2) our 3.125% Notes due 2028; and (3) our 2.625% Notes due 2033. Description of ...",
+        "section": "GENERAL",
+        "path": "data/raw\\789019_2024.htm"
+      },
+      {
+        "company": "NVDA",
+        "year": 2022,
+        "excerpt": "EX-3.1 2 nvidia-restatedcertificate.htm EX-3.1 Document RESTATED CERTIFICATE OF INCORPORATION NVIDIA Corporation , a corporation organized and existing under and by virtue of the General Corporation Law of the State of Delaware, hereby certifies as follows: 1. The name of the corporation is NVIDIA Corporation . 2. The corporation\u2019s original Certificate of Incorporation was filed with the Secretary of State on February 24, 1998 under the name of N...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2022.htm"
+      },
+      {
+        "company": "NVDA",
+        "year": 2023,
+        "excerpt": "EX-4.6 2 nvidia-202310xkdescription.htm EX-4.6 Document Exhibit 4.6 DESCRIPTION OF THE REGISTRANT\u2019S SECURITIES REGISTERED PURSUANT TO SECTION 12 OF THE SECURITIES EXCHANGE ACT OF 1934 NVIDIA Corporation (\u201c we ,\u201d \u201c our ,\u201d \u201c us ,\u201d or the \u201c Company \u201d) has one class of securities registered under Section 12 of the Securities Exchange Act of 1934, as amended: our common stock. DESCRIPTION OF COMMON STOCK General The following summary of the terms of o...",
+        "section": "GENERAL",
+        "path": "data/raw\\1045810_2023.htm"
+      }
+    ]
+  }
+]

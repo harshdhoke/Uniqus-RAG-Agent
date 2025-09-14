@@ -1,0 +1,19 @@
+# Core
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+lxml>=4.9.4
+
+# Vector & embeddings
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.1
+numpy>=1.26.4
+
+# Utilities
+tqdm>=4.66.4
+pandas>=2.2.2
+rapidfuzz>=3.9.1
+rich>=13.7.1
+
+# (Optional) PDF support (only used if a filing is PDF)
+pdfplumber>=0.11.4
+PyPDF2>=3.0.1

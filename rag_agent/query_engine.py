@@ -8,6 +8,7 @@ from .retriever import Retriever
 from .vectorstore import VectorStore
 from .embeddings import EmbeddingModel
 from .agent import agent_plan, SubQuery, Plan
+import math
 
 NUM_PAT = re.compile(r"(?:(?:\$\s*)?[\d]{1,3}(?:[,\s][\d]{3})*(?:\.\d+)?\s*(?:billion|million|thousand|bn|m|k)?|\$?\d+(?:\.\d+)?%|\d+(?:\.\d+)?\s*%)", re.IGNORECASE)
 
@@ -35,7 +36,22 @@ def normalize_number(s: str) -> float:
         return float('nan')
 
 def percent_str(n: float) -> str:
-    return f"{n:.1f}%"
+    try:
+        x = float(n)
+    except Exception:
+        return "N/A"
+    if math.isnan(x) or math.isinf(x):
+        return "N/A"
+
+    # Heuristic rescale for over-multiplied percents
+    if abs(x) > 10000:
+        x = x / 10000.0
+    elif abs(x) > 100:
+        x = x / 100.0
+
+    # Truncate to 2 decimals (floor toward zero)
+    x = math.trunc(x * 100.0) / 100.0
+    return f"{x:.2f}%"
 
 def best_numeric_from_snippets(snips: List[str]) -> Tuple[str, float]:
     # Heuristic: choose the numeric token with max magnitude (revenues) or with % sign for margins
